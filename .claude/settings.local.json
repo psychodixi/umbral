@@ -3,7 +3,11 @@
     "allow": [
       "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; node --version; npm --version; npm install)",
       "Skill(dataviz)",
-      "Skill(dataviz:*)"
+      "Skill(dataviz:*)",
+      "mcp__530303a3-857e-48fc-b8cb-e56cd63c14e4__notion-create-pages",
+      "mcp__530303a3-857e-48fc-b8cb-e56cd63c14e4__notion-create-database",
+      "mcp__530303a3-857e-48fc-b8cb-e56cd63c14e4__notion-create-view",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build)"
     ]
   }
 }
