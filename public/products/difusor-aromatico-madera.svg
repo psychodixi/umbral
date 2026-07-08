@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f1e9db"/>
+  <circle cx="400" cy="400" r="270" fill="#e4d8c3"/>
+  <ellipse cx="400" cy="650" rx="220" ry="22" fill="#d9c9ad"/>
+  <!-- vapor -->
+  <g fill="none" stroke="#faf6ef" stroke-width="14" stroke-linecap="round">
+    <path d="M 370 300 q -30 -50 0 -95 q 28 -42 4 -85"/>
+    <path d="M 440 320 q 34 -55 6 -100 q -24 -40 2 -80" opacity="0.7"/>
+  </g>
+  <!-- cuerpo del difusor -->
+  <path d="M 260 470 q 0 -130 140 -130 q 140 0 140 130 q 0 120 -60 160 h -160 q -60 -40 -60 -160 z" fill="#c98a5b"/>
+  <path d="M 260 470 q 0 -130 140 -130 q 70 0 105 33 l -190 227 h -15 q -40 -40 -40 -130 z" fill="#b9784a" opacity="0.6"/>
+  <!-- vetas de madera -->
+  <g fill="none" stroke="#8e5a33" stroke-width="6" stroke-linecap="round" opacity="0.7">
+    <path d="M 300 420 q 100 -26 200 0"/>
+    <path d="M 288 480 q 112 -30 224 0"/>
+    <path d="M 296 540 q 104 -26 208 0"/>
+    <path d="M 320 596 q 80 -20 160 0"/>
+  </g>
+  <!-- boquilla y luz -->
+  <ellipse cx="400" cy="342" rx="46" ry="16" fill="#5f4c3b"/>
+  <ellipse cx="400" cy="338" rx="30" ry="10" fill="#f6d8a8"/>
+  <rect x="330" y="630" width="140" height="18" rx="9" fill="#5f4c3b"/>
+  <circle cx="400" cy="500" r="34" fill="#f6d8a8" opacity="0.9"/>
+  <circle cx="400" cy="500" r="52" fill="#f6d8a8" opacity="0.35"/>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1000">
+  <rect width="900" height="1000" fill="#f1e9db"/>
+  <!-- arco -->
+  <path d="M 130 1000 L 130 430 Q 130 150 450 150 Q 770 150 770 430 L 770 1000 Z" fill="#e0cfae"/>
+  <path d="M 170 1000 L 170 450 Q 170 190 450 190 Q 730 190 730 450 L 730 1000 Z" fill="#b0532c"/>
+  <!-- sol -->
+  <circle cx="450" cy="360" r="90" fill="#f6d8a8"/>
+  <!-- repisa -->
+  <rect x="230" y="520" width="440" height="22" rx="10" fill="#8e401f"/>
+  <g>
+    <rect x="270" y="440" width="60" height="80" rx="8" fill="#faf6ef"/>
+    <rect x="270" y="440" width="60" height="22" rx="8" fill="#5f4c3b"/>
+    <rect x="355" y="420" width="70" height="100" rx="10" fill="#e4d8c3"/>
+    <path d="M 470 520 q -8 -70 35 -96 q 43 26 35 96 z" fill="#faf6ef"/>
+    <rect x="570" y="452" width="66" height="68" rx="33" fill="#75806b"/>
+  </g>
+  <!-- mesa con jarrón -->
+  <rect x="250" y="820" width="400" height="26" rx="12" fill="#5f4c3b"/>
+  <rect x="280" y="846" width="24" height="154" fill="#5f4c3b"/>
+  <rect x="596" y="846" width="24" height="154" fill="#5f4c3b"/>
+  <!-- jarrón grande -->
+  <path d="M 380 820 q -20 -90 30 -130 q -16 -34 4 -60 h 30 q 20 26 4 60 q 50 40 30 130 z" fill="#faf6ef"/>
+  <path d="M 396 690 h 66" stroke="#e4d8c3" stroke-width="8"/>
+  <!-- ramas -->
+  <g fill="none" stroke="#75806b" stroke-width="10" stroke-linecap="round">
+    <path d="M 428 640 q -4 -60 -40 -92"/>
+    <path d="M 432 640 q 10 -70 52 -96"/>
+  </g>
+  <g fill="#75806b">
+    <ellipse cx="380" cy="540" rx="26" ry="14" transform="rotate(-35 380 540)"/>
+    <ellipse cx="492" cy="534" rx="26" ry="14" transform="rotate(30 492 534)"/>
+    <ellipse cx="440" cy="510" rx="24" ry="13" transform="rotate(-8 440 510)"/>
+  </g>
+  <!-- libros -->
+  <rect x="520" y="770" width="110" height="18" rx="6" fill="#e4d8c3"/>
+  <rect x="532" y="752" width="90" height="18" rx="6" fill="#8e401f"/>
+  <rect x="544" y="734" width="70" height="18" rx="6" fill="#75806b"/>
+</svg>

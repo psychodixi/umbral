@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f1e9db"/>
+  <rect x="110" y="120" width="580" height="480" rx="24" fill="#e4d8c3"/>
+  <!-- barra de acacia -->
+  <rect x="160" y="330" width="480" height="70" rx="14" fill="#b9784a"/>
+  <g fill="none" stroke="#8e5a33" stroke-width="6" stroke-linecap="round" opacity="0.8">
+    <path d="M 190 352 q 120 -12 240 0 t 180 6"/>
+    <path d="M 200 378 q 140 12 280 0 t 140 -4"/>
+  </g>
+  <!-- cuchillos suspendidos -->
+  <g>
+    <!-- chef -->
+    <rect x="230" y="240" width="26" height="90" rx="10" fill="#5f4c3b"/>
+    <path d="M 226 400 l 34 0 l -6 150 q -11 26 -22 0 z" fill="#dfe3e6"/>
+    <path d="M 226 400 l 17 0 l -6 148 q -6 14 -11 -2 z" fill="#c3c9cd"/>
+    <!-- santoku -->
+    <rect x="380" y="248" width="26" height="82" rx="10" fill="#2b211a"/>
+    <path d="M 372 400 l 42 0 l -4 120 q -18 30 -38 4 z" fill="#dfe3e6"/>
+    <circle cx="393" cy="450" r="6" fill="#f1e9db"/>
+    <circle cx="393" cy="478" r="6" fill="#f1e9db"/>
+    <!-- puntilla -->
+    <rect x="530" y="260" width="22" height="70" rx="9" fill="#5f4c3b"/>
+    <path d="M 528 400 l 26 0 l -4 96 q -8 20 -16 2 z" fill="#dfe3e6"/>
+  </g>
+  <!-- destellos magnéticos -->
+  <g stroke="#8e401f" stroke-width="8" stroke-linecap="round">
+    <path d="M 300 310 l 0 -18"/><path d="M 330 316 l 6 -18"/><path d="M 270 316 l -6 -18"/>
+    <path d="M 460 310 l 0 -18"/><path d="M 490 316 l 6 -18"/>
+  </g>
+  <ellipse cx="400" cy="650" rx="240" ry="22" fill="#d9c9ad"/>
+</svg>

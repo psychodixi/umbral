@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f1e9db"/>
+  <circle cx="400" cy="380" r="270" fill="#e4d8c3"/>
+  <ellipse cx="400" cy="620" rx="240" ry="26" fill="#d9c9ad"/>
+  <!-- base giratoria -->
+  <ellipse cx="400" cy="600" rx="210" ry="42" fill="#8e401f"/>
+  <ellipse cx="400" cy="588" rx="210" ry="42" fill="#b0532c"/>
+  <!-- frascos fila trasera -->
+  <g>
+    <rect x="250" y="380" width="64" height="150" rx="14" fill="#faf6ef"/>
+    <rect x="250" y="380" width="64" height="46" rx="14" fill="#75806b"/>
+    <rect x="262" y="448" width="40" height="52" rx="6" fill="#e4d8c3"/>
+    <rect x="340" y="356" width="64" height="174" rx="14" fill="#faf6ef"/>
+    <rect x="340" y="356" width="64" height="46" rx="14" fill="#b0532c"/>
+    <rect x="352" y="430" width="40" height="60" rx="6" fill="#e4d8c3"/>
+    <rect x="430" y="372" width="64" height="158" rx="14" fill="#faf6ef"/>
+    <rect x="430" y="372" width="64" height="46" rx="14" fill="#5f4c3b"/>
+    <rect x="442" y="442" width="40" height="56" rx="6" fill="#e4d8c3"/>
+    <rect x="520" y="392" width="64" height="138" rx="14" fill="#faf6ef"/>
+    <rect x="520" y="392" width="64" height="44" rx="14" fill="#75806b"/>
+    <rect x="532" y="456" width="40" height="50" rx="6" fill="#e4d8c3"/>
+  </g>
+  <!-- frascos fila delantera -->
+  <g>
+    <rect x="300" y="440" width="70" height="160" rx="15" fill="#fffdf8"/>
+    <rect x="300" y="440" width="70" height="50" rx="15" fill="#b0532c"/>
+    <rect x="313" y="512" width="44" height="60" rx="6" fill="#f1e9db"/>
+    <rect x="430" y="440" width="70" height="160" rx="15" fill="#fffdf8"/>
+    <rect x="430" y="440" width="70" height="50" rx="15" fill="#2b211a"/>
+    <rect x="443" y="512" width="44" height="60" rx="6" fill="#f1e9db"/>
+  </g>
+  <!-- flechas de giro -->
+  <path d="M 200 300 A 210 90 0 0 1 400 240" fill="none" stroke="#8e401f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 400 240 l -26 -14 m 26 14 l -28 12" stroke="#8e401f" stroke-width="10" stroke-linecap="round" fill="none"/>
+  <path d="M 600 300 A 210 90 0 0 0 460 246" fill="none" stroke="#8e401f" stroke-width="10" stroke-linecap="round" opacity="0.5"/>
+</svg>

@@ -15,7 +15,10 @@
   --color-ink: #1f1b16;
   --color-ink-soft: #35302a;
   --color-paper: #f6f4f0;
+}
 
+/* Las variables de next/font viven en <body>, por eso deben ir inline */
+@theme inline {
   --font-display: var(--font-fraunces), Georgia, serif;
   --font-sans: var(--font-inter), system-ui, sans-serif;
 }

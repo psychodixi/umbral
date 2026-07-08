@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <rect width="800" height="800" fill="#f1e9db"/>
+  <circle cx="400" cy="360" r="260" fill="#e4d8c3"/>
+  <ellipse cx="400" cy="630" rx="250" ry="24" fill="#d9c9ad"/>
+  <!-- torre agua -->
+  <rect x="210" y="220" width="150" height="300" rx="20" fill="#faf6ef"/>
+  <rect x="228" y="260" width="114" height="200" rx="14" fill="#cfd9d6"/>
+  <path d="M 228 340 q 28 -16 57 0 t 57 0 v 120 h -114 z" fill="#9fb8b2"/>
+  <rect x="210" y="490" width="180" height="110" rx="18" fill="#b0532c"/>
+  <ellipse cx="300" cy="545" rx="62" ry="26" fill="#8e401f"/>
+  <ellipse cx="300" cy="538" rx="62" ry="24" fill="#cfe4e0"/>
+  <!-- torre comida -->
+  <rect x="440" y="180" width="150" height="340" rx="20" fill="#faf6ef"/>
+  <rect x="458" y="220" width="114" height="240" rx="14" fill="#e8d9bd"/>
+  <g fill="#b0532c">
+    <circle cx="490" cy="380" r="12"/><circle cx="525" cy="400" r="12"/>
+    <circle cx="558" cy="378" r="12"/><circle cx="505" cy="424" r="12"/>
+    <circle cx="545" cy="430" r="12"/><circle cx="528" cy="356" r="12"/>
+  </g>
+  <rect x="420" y="490" width="190" height="110" rx="18" fill="#5f4c3b"/>
+  <ellipse cx="515" cy="545" rx="66" ry="26" fill="#41332a"/>
+  <ellipse cx="515" cy="538" rx="66" ry="24" fill="#e8d9bd"/>
+  <g fill="#b0532c">
+    <circle cx="492" cy="536" r="9"/><circle cx="520" cy="542" r="9"/><circle cx="544" cy="533" r="9"/>
+  </g>
+  <!-- huella -->
+  <g fill="#8e401f" transform="translate(360 660)">
+    <ellipse cx="0" cy="16" rx="26" ry="20"/>
+    <circle cx="-30" cy="-8" r="10"/><circle cx="-10" cy="-18" r="10"/>
+    <circle cx="10" cy="-18" r="10"/><circle cx="30" cy="-8" r="10"/>
+  </g>
+</svg>
