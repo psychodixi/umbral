@@ -7,7 +7,19 @@
       "mcp__530303a3-857e-48fc-b8cb-e56cd63c14e4__notion-create-pages",
       "mcp__530303a3-857e-48fc-b8cb-e56cd63c14e4__notion-create-database",
       "mcp__530303a3-857e-48fc-b8cb-e56cd63c14e4__notion-create-view",
-      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build)"
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm run build)",
+      "PowerShell(try { \\(Get-Command gh -ErrorAction Stop\\).Source; gh auth status 2>&1 } catch { Write-Output \"gh not found\" })",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm install -g vercel 2>&1 | Select-Object -Last 15)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;\" + $env:Path; npm config get prefix; Test-Path \"$env:APPDATA\\\\npm\\\\vercel.cmd\")",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;$env:APPDATA\\\\npm;\" + $env:Path; cd \"C:\\\\Claude Code\\\\Proyecto Serio Nani\"; vercel login 2>&1)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;$env:APPDATA\\\\npm;\" + $env:Path; vercel whoami 2>&1)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;$env:APPDATA\\\\npm;\" + $env:Path; cd \"C:\\\\Claude Code\\\\Proyecto Serio Nani\"; vercel --prod --yes 2>&1)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;$env:APPDATA\\\\npm;\" + $env:Path; cd \"C:\\\\Claude Code\\\\Proyecto Serio Nani\"; vercel --prod --yes --name umbral-demo 2>&1)",
+      "Bash(curl -s -o /dev/null -w \"Home: %{http_code}\\\\n\" https://umbral-demo.vercel.app/)",
+      "Bash(curl -s -o /dev/null -w \"Admin: %{http_code}\\\\n\" https://umbral-demo.vercel.app/admin)",
+      "Bash(curl -s -o /dev/null -w \"Producto: %{http_code}\\\\n\" https://umbral-demo.vercel.app/productos/organizador-giratorio-especias)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;$env:APPDATA\\\\npm;\" + $env:Path; cd \"C:\\\\Claude Code\\\\Proyecto Serio Nani\"; vercel --prod --yes 2>&1 | tail -20)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\nodejs;$env:APPDATA\\\\npm;\" + $env:Path; cd \"C:\\\\Claude Code\\\\Proyecto Serio Nani\"; vercel --prod --yes 2>&1 | Select-Object -Last 15)"
     ]
   }
 }
