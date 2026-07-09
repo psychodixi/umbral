@@ -1,6 +1,7 @@
 import { CartDrawer } from "@/components/store/CartDrawer";
 import { Footer } from "@/components/store/Footer";
 import { Header } from "@/components/store/Header";
+import { WhatsAppButton } from "@/components/store/WhatsAppButton";
 import { CartProvider } from "@/components/store/cart-context";
 
 export default function StoreLayout({
@@ -12,6 +13,7 @@ export default function StoreLayout({
       <main className="min-h-screen">{children}</main>
       <Footer />
       <CartDrawer />
+      <WhatsAppButton />
     </CartProvider>
   );
 }

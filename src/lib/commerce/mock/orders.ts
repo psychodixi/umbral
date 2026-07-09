@@ -44,7 +44,8 @@ const comunas: Array<[string, string]> = [
   ["Puerto Montt", "Los Lagos"], ["Talca", "Maule"],
 ];
 
-const sellable = products.filter((p) => !p.comingSoon);
+// El historial incluye lo que se vendió: disponibles y el agotado (se vendió entero)
+const sellable = products.filter((p) => p.availability !== "proximamente");
 const supplierByProduct = new Map(inventory.map((i) => [i.productId, i.supplier]));
 
 function isoDate(d: Date): string {

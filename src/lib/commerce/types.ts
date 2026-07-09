@@ -25,6 +25,20 @@ export type Collection = {
   handle: string;
   title: string;
   description: string;
+  image: string;
+};
+
+/**
+ * Estado comercial del producto (mecánica de escasez):
+ * - disponible: se puede comprar
+ * - agotado: existió y se vendió — prueba social, se puede pedir aviso de reposición
+ * - proximamente: llamativo para testear interés, aún no llega
+ */
+export type Availability = "disponible" | "agotado" | "proximamente";
+
+export type ProductRating = {
+  value: number; // 0-5
+  count: number;
 };
 
 export type Product = {
@@ -39,8 +53,9 @@ export type Product = {
   images: ProductImage[];
   variants: ProductVariant[];
   featured: boolean;
-  /** Producto llamativo para testear interés: se muestra pero no se vende. */
-  comingSoon: boolean;
+  availability: Availability;
+  /** Reseñas simuladas en la demo; en producción vienen de una app de reviews. */
+  rating: ProductRating | null;
 };
 
 /* ── Datos administrativos (equivalen a Admin API / metafields) ── */

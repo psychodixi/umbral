@@ -1,20 +1,28 @@
-import type { Collection, InventoryItem, Product, Supplier } from "../types";
+import type {
+  Collection,
+  InventoryItem,
+  Product,
+  Supplier,
+} from "../types";
 
 export const collections: Collection[] = [
   {
     handle: "organizacion",
     title: "Organización",
     description: "Soluciones para que cada cosa tenga su lugar.",
+    image: "/photos/living-luminoso.jpg",
   },
   {
     handle: "cocina",
     title: "Cocina",
     description: "Orden y calidez para el corazón de la casa.",
+    image: "/photos/cocina.jpg",
   },
   {
     handle: "mascotas",
     title: "Mascotas",
     description: "Para que ellos también vivan mejor en casa.",
+    image: "/photos/gato.jpg",
   },
 ];
 
@@ -26,7 +34,10 @@ const suppliers: Record<string, Supplier> = {
 
 type CatalogEntry = {
   product: Product;
-  inventory: Omit<InventoryItem, "productId" | "handle" | "title" | "sku" | "price">;
+  inventory: Omit<
+    InventoryItem,
+    "productId" | "handle" | "title" | "sku" | "price"
+  >;
 };
 
 function money(amount: number) {
@@ -53,8 +64,12 @@ const entries: CatalogEntry[] = [
       tags: ["cocina", "orden", "destacado"],
       images: [
         {
-          url: "/products/organizador-giratorio-especias.svg",
-          altText: "Organizador giratorio de especias con frascos ordenados",
+          url: "/photos/especias.jpg",
+          altText: "Especias y condimentos ordenados sobre mesa de cocina",
+        },
+        {
+          url: "/photos/cocina.jpg",
+          altText: "Cocina moderna luminosa donde vive el organizador",
         },
       ],
       variants: [
@@ -67,7 +82,8 @@ const entries: CatalogEntry[] = [
         },
       ],
       featured: true,
-      comingSoon: false,
+      availability: "disponible",
+      rating: { value: 4.8, count: 126 },
     },
     inventory: {
       stock: 42,
@@ -95,8 +111,12 @@ const entries: CatalogEntry[] = [
       tags: ["closet", "orden", "destacado"],
       images: [
         {
-          url: "/products/set-organizadores-closet.svg",
-          altText: "Set de organizadores de clóset plegables apilados",
+          url: "/photos/closet-poleras.jpg",
+          altText: "Clóset con ropa ordenada en colgadores",
+        },
+        {
+          url: "/photos/doblar-ropa.jpg",
+          altText: "Ropa doblada y clasificada lista para organizar",
         },
       ],
       variants: [
@@ -109,7 +129,8 @@ const entries: CatalogEntry[] = [
         },
       ],
       featured: true,
-      comingSoon: false,
+      availability: "disponible",
+      rating: { value: 4.7, count: 89 },
     },
     inventory: {
       stock: 7,
@@ -137,8 +158,12 @@ const entries: CatalogEntry[] = [
       tags: ["mascotas", "destacado"],
       images: [
         {
-          url: "/products/dispensador-mascotas.svg",
-          altText: "Dispensador doble de agua y comida para mascotas",
+          url: "/photos/perros.jpg",
+          altText: "Dos perros felices corriendo al atardecer",
+        },
+        {
+          url: "/photos/gato.jpg",
+          altText: "Gato relajado en casa",
         },
       ],
       variants: [
@@ -151,7 +176,8 @@ const entries: CatalogEntry[] = [
         },
       ],
       featured: true,
-      comingSoon: false,
+      availability: "disponible",
+      rating: { value: 4.9, count: 203 },
     },
     inventory: {
       stock: 26,
@@ -168,7 +194,7 @@ const entries: CatalogEntry[] = [
       shortDescription:
         "Módulos transparentes apilables que convierten cualquier rincón en almacenaje.",
       description:
-        "El almacenaje que crece contigo. Cada módulo es un cajón transparente de apertura frontal que se apila de forma estable, para armar la torre que tu espacio necesite: cosméticos, herramientas, juguetes o despensa. Ves todo sin abrir nada.",
+        "El almacenaje que crece contigo. Cada módulo es un cajón transparente de apertura frontal que se apila de forma estable, para armar la torre que tu espacio necesite: cosméticos, herramientas, juguetes o despensa. Ves todo sin abrir nada. Se agotó en su primera importación — déjanos tu correo y te avisamos apenas vuelva.",
       highlights: [
         "Apilables de forma estable y segura",
         "Apertura frontal tipo cajón",
@@ -179,8 +205,12 @@ const entries: CatalogEntry[] = [
       tags: ["orden", "almacenaje"],
       images: [
         {
-          url: "/products/cajonera-apilable-transparente.svg",
-          altText: "Cajonera modular transparente apilada",
+          url: "/photos/dormitorio.jpg",
+          altText: "Dormitorio elegante y ordenado",
+        },
+        {
+          url: "/photos/bano.jpg",
+          altText: "Baño moderno con almacenaje impecable",
         },
       ],
       variants: [
@@ -189,14 +219,15 @@ const entries: CatalogEntry[] = [
           title: "Módulo individual",
           sku: "UMB-ORG-004",
           price: money(12990),
-          availableForSale: true,
+          availableForSale: false,
         },
       ],
       featured: false,
-      comingSoon: false,
+      availability: "agotado",
+      rating: { value: 4.6, count: 54 },
     },
     inventory: {
-      stock: 34,
+      stock: 0,
       criticalThreshold: 12,
       costPerUnit: money(3800),
       supplier: suppliers.guangzhou,
@@ -221,8 +252,12 @@ const entries: CatalogEntry[] = [
       tags: ["proximamente", "bienestar"],
       images: [
         {
-          url: "/products/difusor-aromatico-madera.svg",
-          altText: "Difusor aromático con cuerpo de madera y vapor suave",
+          url: "/photos/aceite-esencial.jpg",
+          altText: "Aceite esencial en frasco ámbar con luz cálida",
+        },
+        {
+          url: "/photos/living-beige.jpg",
+          altText: "Living cálido donde luce el difusor",
         },
       ],
       variants: [
@@ -235,7 +270,8 @@ const entries: CatalogEntry[] = [
         },
       ],
       featured: false,
-      comingSoon: true,
+      availability: "proximamente",
+      rating: null,
     },
     inventory: {
       stock: 0,
@@ -263,8 +299,12 @@ const entries: CatalogEntry[] = [
       tags: ["proximamente", "cocina"],
       images: [
         {
-          url: "/products/soporte-magnetico-cuchillos-acacia.svg",
-          altText: "Barra magnética de madera con cuchillos suspendidos",
+          url: "/photos/tabla-cocina.jpg",
+          altText: "Tabla de cocina con cuchillo e ingredientes frescos",
+        },
+        {
+          url: "/photos/cocina.jpg",
+          altText: "Cocina moderna donde se instala la barra",
         },
       ],
       variants: [
@@ -277,7 +317,8 @@ const entries: CatalogEntry[] = [
         },
       ],
       featured: false,
-      comingSoon: true,
+      availability: "proximamente",
+      rating: null,
     },
     inventory: {
       stock: 0,

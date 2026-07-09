@@ -11,4 +11,7 @@ export const brand = {
   email: "hola@umbral.cl",
   instagram: "@umbral.cl",
   city: "Santiago, Chile",
+  /** Placeholder demo — reemplazar por el número real antes del lanzamiento. */
+  whatsapp: "+56 9 1234 5678",
+  whatsappLink: "https://wa.me/56912345678",
 } as const;
